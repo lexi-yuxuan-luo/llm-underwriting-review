@@ -18,6 +18,7 @@ Why this design:
 import json
 import re
 import unicodedata
+from datetime import date
 from typing import Literal, Optional
 
 from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
@@ -71,18 +72,23 @@ class DaysField(_FieldBase):
     value: Optional[int] = Field(default=None, ge=0, le=MAX_DAYS)
 
 
+class DateField(_FieldBase):
+    value: Optional[date] = None   # JSON gives "YYYY-MM-DD"; pydantic converts it
+
+
 class BoolField(_FieldBase):
     value: Optional[bool] = None
 
 
 class Extraction(BaseModel):
-    """The ten facts extracted from one merchant website."""
+    """The eleven facts extracted from one merchant website."""
     model_config = ConfigDict(extra="forbid")
 
     site_category: CategoryField
     restricted_category: RestrictedField
     fulfilment_type: FulfilmentTypeField
-    max_fulfilment_days: DaysField          # feeds delivery_lag_days -> EAD in project 1
+    max_fulfilment_days: DaysField          # a stated duration, e.g. "ships in 6-8 weeks"
+    latest_service_date: DateField          # a stated date, e.g. the festival date; code turns it into days
     advance_payment: BoolField
     refund_policy: RefundPolicyField
     refund_window_days: DaysField
@@ -94,6 +100,22 @@ class Extraction(BaseModel):
 FIELD_NAMES = tuple(Extraction.model_fields)
 # Fields that drive the onboarding decision; a failed evidence check here goes to manual review.
 DECISION_FIELDS = ("site_category", "max_fulfilment_days", "refund_policy")
+
+
+def fulfilment_days(ex: Extraction, as_of: date) -> Optional[int]:
+    """Longest time from payment to delivery, combining a stated duration and a stated date.
+
+    The LLM copies dates; this code does the arithmetic. In the pilot the model
+    read an event date correctly but computed the number of days wrong, and the
+    evidence check could not catch that. This value feeds delivery_lag_days -> EAD.
+    """
+    candidates = []
+    if ex.max_fulfilment_days.status == "found":
+        candidates.append(ex.max_fulfilment_days.value)
+    d = ex.latest_service_date
+    if d.status == "found" and d.value >= as_of:
+        candidates.append((d.value - as_of).days)
+    return max(candidates) if candidates else None
 
 
 def parse_extraction(raw: str) -> tuple[Optional[Extraction], Optional[str]]:
@@ -152,6 +174,7 @@ if __name__ == "__main__":
                             "evidence": "Pre-orders ship"},
         "max_fulfilment_days": {"value": 56, "status": "found",
                                 "evidence": "Pre-orders ship 6-8 weeks after the campaign closes."},
+        "latest_service_date": nf,
         "advance_payment": {"value": True, "status": "found", "evidence": "Pre-orders"},
         "refund_policy": {"value": "partial_or_store_credit", "status": "found",
                           "evidence": "Refunds are given as store credit only"},
@@ -168,20 +191,28 @@ if __name__ == "__main__":
     assert failed_evidence_fields(ex, site) == []
     print("1. valid output parsed; all evidence found in text")
 
+    event = json.loads(json.dumps(good))
+    event["latest_service_date"] = {"value": "2027-04-18", "status": "found",
+                                    "evidence": "Welcome to Example Gadgets Ltd"}
+    ex2, _ = parse_extraction(json.dumps(event))
+    assert fulfilment_days(ex2, date(2026, 12, 1)) == 138      # date beats the 56-day duration
+    assert fulfilment_days(ex, date(2026, 12, 1)) == 56
+    print("2. days computed by code: 2026-12-01 -> 2027-04-18 = 138")
+
     fake = json.loads(json.dumps(good))
     fake["max_fulfilment_days"] = {"value": 2, "status": "found",
                                    "evidence": "All orders ship within 2 days."}
     ex, _ = parse_extraction(json.dumps(fake))
     assert failed_evidence_fields(ex, site) == ["max_fulfilment_days"]
-    print("2. invented evidence caught: max_fulfilment_days")
+    print("3. invented evidence caught: max_fulfilment_days")
 
     bad = json.loads(json.dumps(good))
     bad["refund_policy"] = {"value": "no_refunds", "status": "not_stated", "evidence": None}
     _, err = parse_extraction(json.dumps(bad))
     assert err is not None
-    print("3. inconsistent field rejected:", err)
+    print("4. inconsistent field rejected:", err)
 
     _, err = parse_extraction("Sure! Here is the JSON you asked for.")
     assert err is not None
-    print("4. non-JSON output rejected:", err)
+    print("5. non-JSON output rejected:", err)
     print("All checks passed.")
