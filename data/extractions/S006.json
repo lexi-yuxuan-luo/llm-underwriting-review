@@ -7,7 +7,7 @@
     },
     "restricted_category": {
       "status": "found",
-      "evidence": "Through evidence-based meditation and mindfulness tools, sleep resources, mental health coaching, and more, Headspace helps you create life-changing habits",
+      "evidence": "Headspace is your lifelong guide to better mental health. Through evidence-based meditation and mindfulness tools, sleep resources, mental health coaching",
       "value": "none"
     },
     "fulfilment_type": {
@@ -66,8 +66,8 @@
     {
       "model_reported": "deepseek-v4.1-flash-1017",
       "input_tokens": 7960,
-      "output_tokens": 356,
-      "called_at": "2026-12-01T07:53:21+00:00",
+      "output_tokens": 355,
+      "called_at": "2026-12-01T08:07:48+00:00",
       "cached": false
     }
   ],

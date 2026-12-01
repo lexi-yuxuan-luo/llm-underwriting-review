@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "We're a small crew in Sheffield making colourful electronics for curious people. We design and manufacture our own boards and kits",
+      "value": "electronics"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "We design and manufacture our own boards and kits, seek out the best bits from Raspberry Pi, Adafruit and friends",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "We ship Monday to Friday from our warehouse in Sheffield. UK orders are sent with Royal Mail, UPS or DHL",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Place your order before 2pm UK time on a weekday and we'll do our best to dispatch it the same day.",
+      "value": false
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Pimoroni Ltd. Unit 1, Parkway Business Park, Parkway Drive, Sheffield, S9 4WN, United Kingdom",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 8632,
+      "output_tokens": 388,
+      "called_at": "2026-12-01T08:08:28+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S017"
+}

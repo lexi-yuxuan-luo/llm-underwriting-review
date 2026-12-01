@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Get LEON delivered straight to your door.",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "serving naturally fast food that not only tastes good but does you good too",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Get LEON delivered straight to your door.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Build by Spork Digital Ltd",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 4359,
+      "output_tokens": 429,
+      "called_at": "2026-12-01T08:15:18+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S040"
+}

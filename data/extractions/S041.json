@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Freshly made breakfast, lunch and sweet platters – from our kitchen to yours.",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Freshly made breakfast, lunch and sweet platters – from our kitchen to yours.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "order by 10 am for same-day delivery",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Some shops require orders by 2pm the previous day.",
+      "value": 1
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "order by 10 am for same-day delivery",
+      "value": false
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "please return the unused product with your proof of purchase within 30 days, and we’ll happily offer a replacement or refund",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "please return the unused product with your proof of purchase within 30 days",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "paying any recurring monthly subscription fees (as set out in your order) to keep your Club Pret Subscription active",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "You can pause your Club Pret Subscription at any time via your Account, log into your account and click 'pause subscription'.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "We are Pret a Manger (Europe) Limited, a company registered England and Wales.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 1,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7309,
+      "output_tokens": 431,
+      "called_at": "2026-12-01T08:09:30+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S041"
+}

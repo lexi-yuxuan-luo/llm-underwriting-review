@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Best Small Group Tours & Adventure Travel | Intrepid Travel US",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Real and remarkable small group trips worldwide",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Lock in selected trips with a flexible deposit if it departs 56+ days from now.",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "Lowest price 22 Jul 2028",
+      "value": "2028-07-22"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Lock in your adventure with a deposit on selected trips",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Pay the rest as you like until full payment is due.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    }
+  },
+  "fulfilment_days": 599,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 10582,
+      "output_tokens": 471,
+      "called_at": "2026-12-01T08:10:28+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S004"
+}

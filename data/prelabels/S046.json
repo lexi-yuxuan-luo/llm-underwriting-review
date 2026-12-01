@@ -1,0 +1,76 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "ANGELtype® is a Los Angeles based clothing and jewelry label established in late 2020.",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "ANGELtype® is a Los Angeles based clothing and jewelry label established in late 2020.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Orders ship every Monday and Thursday, excluding holidays.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Orders containing preorder items ship according to the preorder timeline listed on the product page, typically 6–8 weeks after the initial release unless otherwise stated.",
+      "value": 63
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Orders containing preorder items ship according to the preorder timeline listed on the product page, typically 6–8 weeks after the initial release unless otherwise stated.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "We are happy to offer the following options for items returned within 14 days of delivery... Refund Exchange Store credit",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "We are happy to offer the following options for items returned within 14 days of delivery, in original product packaging, undamaged, unworn (except for try-on), and unwashed",
+      "value": 14
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "By subscribing, you consent to receive marketing emails from ANGELtype®. Offer valid for new subscribers only. 10% discount applies to your first order.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Orders may only be canceled or modified before a shipping label is created. Once an order has entered processing, fulfillment, or has shipped, it cannot be canceled or modified",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "ANGELtype® is a Los Angeles based clothing and jewelry label established in late 2020.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 63,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "refund_policy",
+    "recurring_billing"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 5255,
+      "output_tokens": 652,
+      "called_at": "2026-12-01T08:16:05+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S046"
+}

@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "March 15–21, 2027 | Austin, TX\nBadges on sale now",
+      "value": "events_ticketing"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "4 experiences. 1 week. austin, tx.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "March 15–21, 2027 | Austin, TX",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "March 15–21, 2027 | Austin, TX",
+      "value": "2027-03-21"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Badges on sale now",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "you will not be eligible for a prorated refund of any portion of the subscription fee paid for the then-current subscription period",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "unless you opt out of auto-renewal, such paid subscriptions will be automatically extended for successive renewal periods of the same duration as the subscription term originally selected",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "You can change or resign your paid subscriptions at any time in the manner permitted through your mobile operating system.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2018 – 2026 SXSW, LLC.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 110,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 4577,
+      "output_tokens": 422,
+      "called_at": "2026-12-01T08:09:15+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S037"
+}

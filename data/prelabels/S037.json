@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Badges on sale now",
+      "value": "events_ticketing"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Innovation Conference Film & TV Festival Music Festival Comedy Festival",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "March 15–21, 2027 | Austin, TX",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "March 15–21, 2027 | Austin, TX",
+      "value": "2027-03-21"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Badges on sale now",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "COMPANY WILL NOT REFUND ANY FEES THAT YOU HAVE ALREADY PAID",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "such paid subscriptions will be automatically extended for successive renewal periods",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "You can change or resign your paid subscriptions at any time in the manner permitted through your mobile operating system",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "SXSW, LLC",
+      "value": true
+    }
+  },
+  "fulfilment_days": 110,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "restricted_category"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 4622,
+      "output_tokens": 508,
+      "called_at": "2026-12-01T08:14:52+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S037"
+}

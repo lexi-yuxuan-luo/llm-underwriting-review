@@ -47,7 +47,7 @@
     },
     "cancellation_terms_stated": {
       "status": "found",
-      "evidence": "If payment is not received by the 10th day after the initial charge is due, your order may be canceled at any time",
+      "evidence": "If your payment is declined, you will have a 10-day grace period to pay.",
       "value": true
     },
     "business_identity_stated": {
@@ -58,14 +58,23 @@
   },
   "fulfilment_days": 138,
   "as_of": "2026-12-01",
-  "format_errors": [],
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, evidence longer than 30 words"
+  ],
   "evidence_not_found": [],
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7919,
-      "output_tokens": 423,
-      "called_at": "2026-12-01T07:53:12+00:00",
+      "input_tokens": 5955,
+      "output_tokens": 433,
+      "called_at": "2026-12-01T08:07:29+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5985,
+      "output_tokens": 415,
+      "called_at": "2026-12-01T08:07:33+00:00",
       "cached": false
     }
   ],

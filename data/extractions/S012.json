@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Shop All Organic Regenerative Tallow® Skincare & Candles",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "each balm, soap, and candle is handcrafted in-house using time-honored methods and ingredients sourced exclusively from Northern California",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Free Shipping on Domestic Orders $175+",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "all sales are final",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "please email us at hello@summersolacetallow.com within 5 days",
+      "value": 5
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "This website is operated by Summer Solace, LLC.",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 13268,
+      "output_tokens": 350,
+      "called_at": "2026-12-01T08:08:08+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S012"
+}

@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Products Gummies Oils Soft Gels Topicals CBD for Dogs",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Charlotte's Web™ CBD, The World's Most Trusted Hemp Extract™",
+      "value": "restricted"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "FREE ground shipping* on all orders $75 and over after discounts",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Ground shipping (5-7 business days): $8.99 and free on orders $75+",
+      "value": 12
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Orders placed before 12pm MST ship on the same business day.",
+      "value": false
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "you will be refunded to your original payment method and notified at that time",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "All products carry a 30-day customer satisfaction guarantee from the date the product is delivered.",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Subscribe & Save",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Charlotte's Web, Inc. All rights reserved",
+      "value": true
+    }
+  },
+  "fulfilment_days": 12,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 10313,
+      "output_tokens": 515,
+      "called_at": "2026-12-01T08:15:55+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S045"
+}

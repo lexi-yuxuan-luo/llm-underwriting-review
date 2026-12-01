@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Order Ahead, Delivery, Offers",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Warm Bowls and Plates Salads Sides Harvest Bowl Antibiotic-free roasted chicken, roasted sweet potatoes, apples, goat cheese, roasted almonds, wild rice, organic shredded kale and balsamic vinaigrette",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "A daily batch delivery right to your office to keep your team firing on all cylinders.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "If any Product is discontinued or otherwise becomes unavailable, Sweetgreen reserves the right to cancel your order and provide you a refund for the amount paid for the Product.",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Sweetgreen® and the Hex Bowl™ are trademarks of Sweetgreen, Inc.",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 3810,
+      "output_tokens": 313,
+      "called_at": "2026-12-01T08:09:21+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 3849,
+      "output_tokens": 387,
+      "called_at": "2026-12-01T08:09:24+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S039"
+}

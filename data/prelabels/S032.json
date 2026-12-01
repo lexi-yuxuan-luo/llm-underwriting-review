@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Group Travel & Adventure Holidays | Contiki AU",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "we create unforgettable trips for 18-35s right across the world",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Meet your Trip Leader and future friends at your destination and start wandering",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Lock things in with a £60 deposit, then pay the rest your way with flexible payment plans",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Lock things in with a £60 deposit, then pay the rest your way with flexible payment plans",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Wanna learn more about the T&Cs of your booking? Hit the download button below",
+      "value": false
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© Copyright 2026 Contiki. All Rights Reserved.",
+      "value": false
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 5996,
+      "output_tokens": 498,
+      "called_at": "2026-12-01T08:13:59+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S032"
+}

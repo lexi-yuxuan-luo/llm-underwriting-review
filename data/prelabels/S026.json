@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Razors, Handles & Grooming Goodness | Dollar Shave Club",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Razors, Handles & Grooming Goodness | Dollar Shave Club",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "We make our blades and ship them straight to you",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Delivered & Billed Every:",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "we’ll refund your entire order within 30 days of your purchase",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "within 30 days of your purchase",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Delivered & Billed Every:",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Skip, edit, or cancel anytime",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026, Dollar Shave Club. All Rights Reserved.",
+      "value": false
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 4870,
+      "output_tokens": 483,
+      "called_at": "2026-12-01T08:13:17+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 4909,
+      "output_tokens": 491,
+      "called_at": "2026-12-01T08:13:26+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S026"
+}

@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "International Tours & Small Group Packages | G Adventures",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Classic tours combine the support and security of group travel, unbeatable variety, and the flexibility to go off-script",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Journey to Earth’s last wild, untouched frontier.",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "See all Classic tours",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "G ADVENTURES INC., a company incorporated in Delaware, is registered as a Seller of Travel with the California Seller of Travel Program",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 8692,
+      "output_tokens": 342,
+      "called_at": "2026-12-01T08:08:57+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S031"
+}

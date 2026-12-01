@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Scripts of fate - EP Jewel CD Signed",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Scripts of Fate - Digital Download",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "These are sent out in batches as they are all personally signed and mailed by Jemma Siles herself.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Store credit may be issued at our discretion for items that:",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "please contact us at jemmaunited@eightmgmt.com within 7 days of receiving your order",
+      "value": 7
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 6974,
+      "output_tokens": 345,
+      "called_at": "2026-12-01T08:08:04+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S011"
+}

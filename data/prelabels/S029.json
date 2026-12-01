@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Save 40% on new subscriptions of one or more products",
+      "value": "subscription"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Multivitamin & Nutrients",
+      "value": "restricted"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "until you cancel",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026 Ritual. All rights reserved.",
+      "value": false
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 5476,
+      "output_tokens": 464,
+      "called_at": "2026-12-01T08:13:34+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 5515,
+      "output_tokens": 474,
+      "called_at": "2026-12-01T08:13:42+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S029"
+}

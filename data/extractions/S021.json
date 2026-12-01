@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Humble Bundle sells games, ebooks, software, and other digital content.",
+      "value": "digital_goods"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Humble Bundle sells games, ebooks, software, and other digital content.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "When you purchase something on Humble Bundle, you'll get a key to redeem on Steam, Ubisoft Connect Desktop App, GOG, or another platform.",
+      "value": "digital_instant"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Humble Choice is our PC game membership that gives you a monthly mix of great PC games to own forever",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Skip a month anytime",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "HUMBLE BUNDLE, INC. IS A DELAWARE CORPORATION WITH AN OFFICE AT 360 Park Ave S, Floor 17, New York, NY 10010",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5415,
+      "output_tokens": 393,
+      "called_at": "2026-12-01T08:08:41+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S021"
+}

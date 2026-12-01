@@ -1,0 +1,84 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "With over 6,000 extraordinary holidays across 180 countries, we have one of the widest selections available.",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "From small group adventures to tailor made journeys, you'll find wildlife, family and walking trips through to small ship cruises.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Witness the 2027 total solar eclipse in Oran on an Algerian adventure",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "Jan 2029 Feb 2029 Mar 2029 Apr 2029 May 2029 Jun 2029 Any day",
+      "value": "2029-06-30"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "when booking hotels and accommodation it is usual to pay after the completion of your stay or to only pay a small deposit before arrival",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "If your holiday provider cancels your holiday they will refund you",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "If you choose, for whatever reason, to cancel your holiday then any refund is also subject to their terms and conditions.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    }
+  },
+  "fulfilment_days": 942,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [
+    "restricted_category"
+  ],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 4809,
+      "output_tokens": 441,
+      "called_at": "2026-12-01T08:09:03+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 4847,
+      "output_tokens": 422,
+      "called_at": "2026-12-01T08:09:07+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S033"
+}

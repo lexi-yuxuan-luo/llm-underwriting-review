@@ -1,7 +1,48 @@
-site_id,fetched_on,status,pages,chars
-S001,2026-12-01,http_403,0,0
-S002,2026-12-01,ok,3,24157
-S003,2026-12-01,ok,4,27513
-S004,2026-12-01,ok,5,28273
-S005,2026-12-01,ok,5,29811
-S006,2026-12-01,ok,4,30163
+site_id,category_guess,fetched_on,status,pages,chars,page_urls
+S001,electronics,2026-12-01,http_403,0,0,
+S002,retail_physical,2026-12-01,ok,3,24157,https://www.allbirds.com/ [truncated] | https://www.allbirds.com/pages/returns-exchanges [truncated] | https://www.allbirds.com/pages/help [truncated]
+S003,events_ticketing,2026-12-01,ok,3,19467,https://www.coachella.com/ | https://www.coachella.com/pass-order-info [truncated] | https://www.coachella.com/camping [truncated]
+S004,travel,2026-12-01,ok,5,27809,https://www.intrepidtravel.com/ [truncated] | https://www.intrepidtravel.com/us/world-sale [truncated] | https://www.intrepidtravel.com/us/contact-us/frequently-asked-questions | https://www.intrepidtravel.com/us/booking/manage-booking | https://www.intrepidtravel.com/us/about
+S005,subscription,2026-12-01,ok,5,29687,https://www.hellofresh.com/ [truncated] | https://www.hellofresh.com/eat/low-carb-meal-delivery [truncated] | https://www.hellofresh.com/about/termsandconditions [truncated] | https://www.hellofresh.com/about/faq | https://www.hellofresh.com/about/about-us
+S006,subscription,2026-12-01,ok,4,30163,https://www.headspace.com/ | https://www.headspace.com/terms-and-conditions [truncated] | https://www.headspace.com/articles/what-can-a-mental-health-coach-help-me-with?origin=navigation [truncated] | https://www.headspace.com/about-us?origin=navigation
+S007,retail_physical,2026-12-01,ok,1,1048,https://www.patagonia.com/
+S008,retail_physical,2026-12-01,http_429,0,0,
+S009,retail_physical,2026-12-01,ok,4,24316,https://www.notaryceramics.com/ [truncated] | https://www.notaryceramics.com/pages/return-policy | https://www.notaryceramics.com/policies/terms-of-service [truncated] | https://www.notaryceramics.com/pages/about
+S010,retail_physical,2026-12-01,ok,5,29410,https://emilydemolly.com/ | https://emilydemolly.com/pages/shipping | https://emilydemolly.com/pages/returns | https://emilydemolly.com/pages/faqs [truncated] | https://emilydemolly.com/pages/about-us
+S011,retail_physical,2026-12-01,ok,4,19463,https://jemmasiles.com/ | https://jemmasiles.com/products/complementary-mini-poster | https://jemmasiles.com/policies/refund-policy | https://jemmasiles.com/policies/terms-of-service [truncated]
+S012,retail_physical,2026-12-01,ok,5,40315,https://summersolacetallow.com/ [truncated] | https://summersolacetallow.com/collections/shop-all [truncated] | https://summersolacetallow.com/policies/refund-policy [truncated] | https://summersolacetallow.com/policies/terms-of-service [truncated] | https://summersolacetallow.com/pages/faqs [truncated]
+S013,retail_physical,2026-12-01,ok,5,33758,https://sundae.school/ | https://sundae.school/policies/shipping-policy | https://sundae.school/policies/refund-policy | https://sundae.school/policies/terms-of-service [truncated] | https://sundae.school/pages/about
+S014,retail_physical,2026-12-01,ok,5,40267,https://nyahallo.com/ [truncated] | https://nyahallo.com/pages/shipping-handling [truncated] | https://nyahallo.com/policies/refund-policy [truncated] | https://nyahallo.com/policies/terms-of-service [truncated] | https://nyahallo.com/pages/faq [truncated]
+S015,retail_physical,2026-12-01,ok,5,36284,https://shop.tortoisegeneralstore.com/ | https://shop.tortoisegeneralstore.com/policies/refund-policy | https://shop.tortoisegeneralstore.com/policies/terms-of-service [truncated] | https://shop.tortoisegeneralstore.com/pages/hasami-porcelain [truncated] | https://shop.tortoisegeneralstore.com/pages/about-us [truncated]
+S016,electronics,2026-12-01,ok,3,2589,https://teenage.engineering/ | https://teenage.engineering/store/support/returns | https://teenage.engineering/terms-and-conditions
+S017,electronics,2026-12-01,ok,4,28296,https://shop.pimoroni.com/ | https://shop.pimoroni.com/pages/shipping-information | https://shop.pimoroni.com/pages/terms-of-service [truncated] | https://shop.pimoroni.com/pages/frequently-asked-questions [truncated]
+S018,electronics,2026-12-01,ok,4,32227,https://www.keychron.com/ [truncated] | https://www.keychron.com/policies/refund-policy [truncated] | https://www.keychron.com/policies/terms-of-service [truncated] | https://www.keychron.com/pages/about-us [truncated]
+S019,electronics,2026-12-01,ok,3,4776,https://us.nothing.tech/ | https://us.nothing.tech/account/login?return_to=%2F | https://us.nothing.tech/about
+S020,electronics,2026-12-01,ok,3,12550,https://www.ifixit.com/ | https://www.ifixit.com/go/app [truncated] | https://www.ifixit.com/Guide
+S021,digital_goods,2026-12-01,ok,3,16523,https://www.humblebundle.com/ | https://www.humblebundle.com/terms [truncated] | https://www.humblebundle.com/about
+S022,digital_goods,2026-12-01,too_little_text,2,131,https://www.gog.com/ | https://www.gog.com/about_gog
+S023,digital_goods,2026-12-01,too_little_text,1,283,https://affinity.serif.com/
+S024,digital_goods,2026-12-01,http_403,0,0,
+S025,digital_goods,2026-12-01,blocked_by_robots,0,0,
+S026,subscription,2026-12-01,ok,2,11345,https://www.dollarshaveclub.com/ [truncated] | https://www.dollarshaveclub.com/account/login?return_to=%2F
+S027,subscription,2026-12-01,blocked_by_robots,0,0,
+S028,subscription,2026-12-01,http_429,0,0,
+S029,subscription,2026-12-01,ok,2,15866,https://ritual.com/ [truncated] | https://ritual.com/pages/2026-black-friday-sale-terms-and-conditions%20
+S030,subscription,2026-12-01,blocked_by_robots,0,0,
+S031,travel,2026-12-01,ok,4,30183,https://www.gadventures.com/ [truncated] | https://www.gadventures.com/faqs/ [truncated] | https://www.gadventures.com/about-us/why-travel-with-gadventures/ [truncated] | https://www.gadventures.com/travel-styles/classic/
+S032,travel,2026-12-01,ok,4,17526,https://www.contiki.com/ | https://www.contiki.com/en-au/resources/booking-conditions | https://www.contiki.com/en-gb/faq | https://www.contiki.com/en-gb/about
+S033,travel,2026-12-01,ok,3,15749,https://www.responsibletravel.com/ | https://www.responsibletravel.com/copy/our-terms-and-conditions [truncated] | https://www.responsibletravel.com/copy/about-us
+S034,travel,2026-12-01,ok,2,9677,https://www.wildfrontierstravel.com/ | https://www.wildfrontierstravel.com/en_GB/about-us
+S035,events_ticketing,2026-12-01,ok,1,2555,https://www.glastonburyfestivals.co.uk/
+S036,events_ticketing,2026-12-01,blocked_by_robots,0,0,
+S037,events_ticketing,2026-12-01,ok,2,13055,https://www.sxsw.com/ | https://www.sxsw.com/terms-of-use/ [truncated]
+S038,events_ticketing,2026-12-01,ok,2,6764,https://www.edfringe.com/ | https://www.edfringe.com/about/
+S039,food_delivery,2026-12-01,ok,2,11228,https://www.sweetgreen.com/ | https://www.sweetgreen.com/terms [truncated]
+S040,food_delivery,2026-12-01,ok,4,10353,https://leon.co/ | https://leon.co/delivery/ | https://leon.co/terms-and-conditions/ [truncated] | https://leon.co/what-we-do/
+S041,food_delivery,2026-12-01,ok,5,26001,https://www.pret.co.uk/ | https://www.pret.co.uk/en-GB/orderonline | https://www.pret.co.uk/en-GB/legal [truncated] | https://www.pret.co.uk/en-GB/pret-faqs [truncated] | https://www.pret.co.uk/en-GB/about-pret
+S042,food_delivery,2026-12-01,blocked_by_robots,0,0,
+S043,food_delivery,2026-12-01,ok,4,20706,https://www.honestburgers.co.uk/ | https://www.honestburgers.co.uk/order-online/ | https://www.honestburgers.co.uk/feedback-and-faqs/ [truncated] | https://www.honestburgers.co.uk/about/
+S044,retail_physical,2026-12-01,ok,5,39138,https://www.cbdistillery.com/ [truncated] | https://www.cbdistillery.com/return-policy/ | https://www.cbdistillery.com/terms-and-conditions/ [truncated] | https://www.cbdistillery.com/faqs/ [truncated] | https://www.cbdistillery.com/about-cbd/ [truncated]
+S045,retail_physical,2026-12-01,ok,5,35926,https://www.charlottesweb.com/ [truncated] | https://www.charlottesweb.com/policies/shipping-policy | https://www.charlottesweb.com/policies/refund-policy | https://www.charlottesweb.com/pages/frequently-asked-questions [truncated] | https://www.charlottesweb.com/pages/about-us [truncated]
+S046,retail_physical,2026-12-01,ok,5,16966,https://angeltype.com/ | https://angeltype.com/policies/shipping-policy | https://angeltype.com/apps/returns | https://angeltype.com/pages/faq [truncated] | https://angeltype.com/pages/about-us
+S047,retail_physical,2026-12-01,ok,5,35789,https://lights.com/ | https://lights.com/policies/shipping-policy | https://lights.com/pages/return-policy [truncated] | https://lights.com/pages/terms [truncated] | https://lights.com/pages/help [truncated]

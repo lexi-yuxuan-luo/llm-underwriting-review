@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Responsible Travel - Holidays | Environment | Local People",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "With over 6,000 extraordinary holidays across 180 countries, we have one of the widest selections available.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Our holidays are crafted by expert partners to give you a richer experience",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "Jun 2029",
+      "value": "2029-06-30"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "When you are completely happy and ready to book then you pay them direct",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Your contract is with your holiday provider directly as they run the trip on the ground",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "If you choose, for whatever reason, to cancel your holiday then any refund is also subject to their terms and conditions.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Founded in 2000, Responsible Travel is the world's first and largest responsible holiday company.",
+      "value": false
+    }
+  },
+  "fulfilment_days": 942,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 4972,
+      "output_tokens": 506,
+      "called_at": "2026-12-01T08:14:09+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 5011,
+      "output_tokens": 525,
+      "called_at": "2026-12-01T08:14:18+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S033"
+}

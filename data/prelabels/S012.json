@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Regenerative Suet Tallow® Skincare and Candles",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Regenerative Suet Tallow® Skincare and Candles",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Free Shipping on Domestic Orders $175+",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "We’ll review and may offer a replacement or store credit, depending on the situation.",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "please email us at hello@summersolacetallow.com within 5 days",
+      "value": 5
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Subscribe to the Summer Solace Newsletter for 10% off your order.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "This website is operated by Summer Solace, LLC.",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "refund_policy"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 13230,
+      "output_tokens": 485,
+      "called_at": "2026-12-01T08:11:37+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S012"
+}

@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel.",
+      "value": "subscription"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "From university-led clinical studies to patented capsule design, our scientists formulate each product for efficacy.",
+      "value": "restricted"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel.",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel.",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Subscriptions automatically renew at the full retail price on future orders under the subscription until you cancel.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5285,
+      "output_tokens": 344,
+      "called_at": "2026-12-01T08:08:51+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5324,
+      "output_tokens": 360,
+      "called_at": "2026-12-01T08:08:54+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S029"
+}

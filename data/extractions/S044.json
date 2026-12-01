@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Explore our range of expertly distilled CBD products.",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "We believe that CBD products should be used as a daily, personalized supplement",
+      "value": "restricted"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "All CBDistillery™ products are tested for quality and are carefully inspected before shipment.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "If you aren’t satisfied, contact us within 60 days for a refund or store credit.",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "within a 60-day window of delivery of your product, CBDistillery™ customers can try a new CBD product",
+      "value": 60
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Subscribe & Save 20%\nFree shipping. Modify or cancel anytime.",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Free shipping. Modify or cancel anytime.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Balanced Health Botanicals, LLC, a Colorado limited liability company",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 11364,
+      "output_tokens": 390,
+      "called_at": "2026-12-01T08:09:37+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S044"
+}

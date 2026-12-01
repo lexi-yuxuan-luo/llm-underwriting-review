@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Notary Ceramics Minimal Ceramics Handmade in Portland, Oregon",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "handmade dinnerware, serveware, linens and decor",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "For all international orders we use DHL; for domestic orders we use UPS or USPS 2-day shipping.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "all products in our Signature Lighting Collection & all products labeled \"pre-order\" will ship within 2-4 weeks.",
+      "value": 28
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "all products in our Signature Lighting Collection & all products labeled \"pre-order\" will ship within 2-4 weeks.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "We do not offer refunds or exchanges.",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Cancellations may only be made within the first 30 minutes of purchasing.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "8035 SE 13th Ave.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 28,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7264,
+      "output_tokens": 394,
+      "called_at": "2026-12-01T08:07:53+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S009"
+}

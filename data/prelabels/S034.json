@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Small Group Adventure Tours & Tailor-Made Holidays",
+      "value": "travel"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "We specialise in immersive and responsible small group tours and tailor-made holidays worldwide.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Check out our range of 2028 departures",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Book now for 2028",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "We specialise in stylish and original small group tours and tailor-made holidays worldwide.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Wild Frontiers is an award-winning adventure travel company, founded in 1998 by travel writer Jonny Bealby.",
+      "value": false
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 3302,
+      "output_tokens": 455,
+      "called_at": "2026-12-01T08:14:27+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 3341,
+      "output_tokens": 476,
+      "called_at": "2026-12-01T08:14:35+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S034"
+}

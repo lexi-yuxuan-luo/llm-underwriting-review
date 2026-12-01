@@ -1,0 +1,76 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Artist-Designed Whimsical Fairycore & Fantasy fashion",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Artist-Designed Whimsical Fairycore & Fantasy fashion",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "We ship all orders from New York, United States, using UPS and USPS.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "ETA mid–late December 2026",
+      "value": "2026-12-31"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "We operate mostly on a preorder model to avoid waste and overproduction.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Items that have been tried on: A 15% restocking fee applies",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "We have a 14-day return policy, which means you have 14 days after receiving your item to request a return.",
+      "value": 14
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "We don’t offer custom or made-to-order designs. Our focus is on creating unique, limited-quantity pieces for everyone to enjoy.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "You may request to cancel any order before it has shipped.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "This website is operated by Nyahallo Ltd and Nyahallo LLC.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 30,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "fulfilment_type",
+    "refund_window_days"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 11029,
+      "output_tokens": 556,
+      "called_at": "2026-12-01T08:12:08+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S014"
+}

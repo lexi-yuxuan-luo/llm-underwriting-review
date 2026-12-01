@@ -1,0 +1,27 @@
+{
+  "extraction": null,
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 2 problem(s): Value error, evidence longer than 30 words",
+    "schema error: 2 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": null,
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5161,
+      "output_tokens": 437,
+      "called_at": "2026-12-01T08:09:45+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 5192,
+      "output_tokens": 401,
+      "called_at": "2026-12-01T08:09:48+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S046"
+}

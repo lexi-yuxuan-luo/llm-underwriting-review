@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Coachella Valley Music & Arts Festival",
+      "value": "events_ticketing"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Coachella Valley Music & Arts Festival",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "APR 9-11 & 16-18, 2027",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "APR 9-11 & 16-18, 2027",
+      "value": "2027-04-18"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "$49 down at checkout, then divide the remaining balance over equal payments through January 2027.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "All sales are final—no refunds, cancellations or exchanges (unless the festival is postponed or canceled).",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Payments are automated and may take up to 72 hours to process.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Defaulting on payments may result in cancellation of your order and all money paid issued as a Coachella Credit",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026 Goldenvoice",
+      "value": true
+    }
+  },
+  "fulfilment_days": 138,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "refund_policy"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 6061,
+      "output_tokens": 541,
+      "called_at": "2026-12-01T08:10:17+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S003"
+}

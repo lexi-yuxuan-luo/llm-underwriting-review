@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Nothing builds smartphones, audio products and AI tools that look good and make life easier.",
+      "value": "electronics"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Nothing builds smartphones, audio products and AI tools that look good and make life easier.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Free shipping on orders over $50",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "30-day returns",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "30-day returns",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Nothing Store Soho 4 Peter Street, Soho, London W1F 0AD, United Kingdom",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 2449,
+      "output_tokens": 337,
+      "called_at": "2026-12-01T08:08:33+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S019"
+}

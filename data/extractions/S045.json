@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Charlotte's Web™ CBD, The World's Most Trusted Hemp Extract™",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Charlotte's Web™ CBD, The World's Most Trusted Hemp Extract™",
+      "value": "restricted"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "We strive to process orders within one business day, Monday through Friday.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Ground shipping (5-7 business days): $8.99 and free on orders $75+",
+      "value": 8
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Orders placed before 12pm MST ship on the same business day.",
+      "value": false
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Once a return is received at our warehouse and a refund is approved, you will be refunded to your original payment method",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "All products carry a 30-day customer satisfaction guarantee from the date the product is delivered.",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "I'm so pleased with the CW Stay Asleep gummies that I have signed up for a regular subscription delivery.",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Charlotte's Web, Inc. All rights reserved",
+      "value": true
+    }
+  },
+  "fulfilment_days": 8,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 10048,
+      "output_tokens": 421,
+      "called_at": "2026-12-01T08:09:41+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S045"
+}

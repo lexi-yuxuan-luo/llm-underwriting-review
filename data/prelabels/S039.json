@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Order Ahead, Delivery, Offers",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Warm Bowls and Plates Salads Sides Harvest Bowl",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "A daily batch delivery right to your office to keep your team firing on all cylinders.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "the payment method(s) you provide will immediately be charged for all fees and taxes applicable to your order",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Sweetgreen reserves the right to cancel your order and provide you a refund for the amount paid for the Product.",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Sweetgreen® and the Hex Bowl™ are trademarks of Sweetgreen, Inc.",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 3784,
+      "output_tokens": 482,
+      "called_at": "2026-12-01T08:15:10+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S039"
+}

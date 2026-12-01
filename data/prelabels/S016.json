@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "professional broadcast cd mounted to k.o.–amp 35",
+      "value": "electronics"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "professional broadcast cd mounted to k.o.–amp 35",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "free shipping over $120*",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "you can return your purchase within 14 days of receiving it.",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "you can return your purchase within 14 days of receiving it.",
+      "value": 14
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "professional broadcast cd mounted to k.o.–amp 35",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "textilgatan 31\n120 30 stockholm\nsweden",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 2001,
+      "output_tokens": 480,
+      "called_at": "2026-12-01T08:12:26+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S016"
+}

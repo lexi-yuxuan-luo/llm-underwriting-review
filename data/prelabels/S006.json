@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Headspace app subscriptions Annual Monthly",
+      "value": "subscription"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Meditation Online therapy Mindfulness Sleep Mental health coaching",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Headspace app subscriptions Annual Monthly",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "50% off your first year, then your subscription automatically renews at full price.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Unless canceled, monthly subscriptions automatically renew each month and annual subscriptions automatically renew each year",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Your subscription can be canceled at any time.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026 Headspace Inc.",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 8184,
+      "output_tokens": 462,
+      "called_at": "2026-12-01T08:10:55+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S006"
+}

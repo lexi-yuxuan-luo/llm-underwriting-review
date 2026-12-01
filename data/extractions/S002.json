@@ -12,7 +12,7 @@
     },
     "fulfilment_type": {
       "status": "found",
-      "evidence": "Shipping $5.00 Subtotal",
+      "evidence": "Free ground shipping on orders over $100",
       "value": "physical_shipping"
     },
     "max_fulfilment_days": {
@@ -52,7 +52,7 @@
     },
     "business_identity_stated": {
       "status": "found",
-      "evidence": "AB Dnam, LLC, a Florida limited liability company with its principal place of business at 8484 Wilshire Blvd., Beverly Hills, CA 90211.",
+      "evidence": "AB Dnam, LLC, a Florida limited liability company with its principal place of business at 8484 Wilshire Blvd., Beverly Hills, CA 90211",
       "value": true
     }
   },
@@ -63,9 +63,9 @@
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7139,
-      "output_tokens": 363,
-      "called_at": "2026-12-01T07:53:10+00:00",
+      "input_tokens": 7084,
+      "output_tokens": 364,
+      "called_at": "2026-12-01T08:07:26+00:00",
       "cached": false
     }
   ],

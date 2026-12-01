@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "The Fringe's 80th edition takes place from the 06 – 30 August 2027. Come join us!",
+      "value": "events_ticketing"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "For three weeks in August, the city of Edinburgh welcomes an explosion of creative energy from around the globe.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "The 80th anniversary of the Edinburgh Festival Fringe will run from 06 – 30 August 2027.",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "The Fringe's 80th edition takes place from the 06 – 30 August 2027.",
+      "value": "2027-08-30"
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "The Fringe's 80th edition takes place from the 06 – 30 August 2027. Come join us!",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "180 High Street, Edinburgh, EH1 1QS",
+      "value": true
+    }
+  },
+  "fulfilment_days": 272,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 2879,
+      "output_tokens": 404,
+      "called_at": "2026-12-01T08:09:18+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S038"
+}

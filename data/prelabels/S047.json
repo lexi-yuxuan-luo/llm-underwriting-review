@@ -1,0 +1,27 @@
+{
+  "extraction": null,
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null",
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": null,
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 10202,
+      "output_tokens": 595,
+      "called_at": "2026-12-01T08:16:16+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 10241,
+      "output_tokens": 595,
+      "called_at": "2026-12-01T08:16:27+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S047"
+}

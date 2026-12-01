@@ -1,0 +1,82 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Emily de Molly is an independent nail lacquer brand located in Canberra, Australia.",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Our finishes include magnetics, reflective glitters, holographics, multichromes, thermals, shimmers, flakies and glitter polishes.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "All orders are shipped direct from our warehouse based in North Carolina.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Black Friday orders may take up to 6 weeks to ship!",
+      "value": 42
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Preorders may take up to 4 weeks to ship!",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "All sales are final, no returns or exchanges can be accepted.",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Join our email list and be the first to know about new products and special offers!",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Cancellations are possible under certain circumstance but please keep in mind that I am on the other side of the world",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "The products on this particular website are located in our USA based warehouse located in North Carolina.",
+      "value": true
+    }
+  },
+  "fulfilment_days": 42,
+  "as_of": "2026-12-01",
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 9581,
+      "output_tokens": 404,
+      "called_at": "2026-12-01T08:07:57+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 9619,
+      "output_tokens": 419,
+      "called_at": "2026-12-01T08:08:02+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S010"
+}

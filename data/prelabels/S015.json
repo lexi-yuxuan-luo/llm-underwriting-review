@@ -1,0 +1,76 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Kitchen & Dining, Bath, Living, Home Decor, Furniture, Office & Stationery, Outdoor, Gardening, Books, Crafting, Accessories, Apparel",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Kitchen & Dining, Bath, Living, Home Decor, Furniture, Office & Stationery, Outdoor, Gardening, Books, Crafting, Accessories, Apparel",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Orders will be shipped out in 2-3 business days.",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "Orders will be shipped out in 2-3 business days.",
+      "value": 3
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Refund: Minus 20% restocking fee (minimum $10). Store Credit: Full amount, usable online or in-store, never expires.",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "Items can only be returned if they are in original unused condition with all original packaging within 14 days of purchase.",
+      "value": 14
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "TGS Weekly Newsletter - November 28, 2026",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Tortoise General Store 12701 Venice Blvd. Los Angeles, CA 90066",
+      "value": true
+    }
+  },
+  "fulfilment_days": 3,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [
+    "site_category",
+    "restricted_category"
+  ],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 13377,
+      "output_tokens": 574,
+      "called_at": "2026-12-01T08:12:18+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S015"
+}

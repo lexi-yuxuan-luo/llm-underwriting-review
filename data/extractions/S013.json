@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Korean Inspired Streetwear | Sundae School",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Korean Inspired Streetwear | Sundae School",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Orders ship in 1–5 business days (Mon–Fri).",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "This is a pre-order item. Orders containing pre-order items will ship together once the pre-order item is ready to ship.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Store credit only Items bought on sale or with a discount code, excluding items marked as “Final Sale”",
+      "value": "partial_or_store_credit"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "Start and ship back within 30 days of delivery (online) or purchase (in-store)",
+      "value": 30
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Change or cancel: Please email counselor@sundae.school as soon as possible.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "117 HESTER ST NEW YORK NY 10002",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 10850,
+      "output_tokens": 392,
+      "called_at": "2026-12-01T08:08:12+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S013"
+}

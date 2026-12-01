@@ -1,0 +1,73 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "HelloFresh meal delivery lets you skip the planning and grocery trips, and enjoy quick-prep, flavor-packed recipes ready in just 20 minutes.",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "HelloFresh® Meal Kits | Free Breakfast for Life + 10 Free Meals",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "91% of our customers feel healthier with a HelloFresh subscription",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "Offer only valid for new customers with qualifying auto-renewing subscription purchase.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "YOUR HELLOFRESH SUBSCRIPTIONS WILL AUTOMATICALLY RENEW UNLESS YOU TAKE STEPS TO PREVENT THEM FROM RENEWING",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Pausing or canceling your meal delivery service should be done by 11:59 pm PST, five days before your next delivery schedule.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "Grocery Delivery E-Services USA, Inc., d/b/a HelloFresh, is a general corporation incorporated in the State of Delaware",
+      "value": true
+    }
+  },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "qwen3.7-max",
+      "input_tokens": 8084,
+      "output_tokens": 545,
+      "called_at": "2026-12-01T08:10:43+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S005"
+}

@@ -1,71 +1,25 @@
 {
-  "extraction": {
-    "site_category": {
-      "status": "found",
-      "evidence": "Enjoy delicious, home-cooked meals without sacrificing quality, variety, or your health goals.",
-      "value": "subscription"
-    },
-    "restricted_category": {
-      "status": "found",
-      "evidence": "From quick-prep meal kits to ready-made meals, HelloFresh gives you more time, less stress, and better eating—night after night.",
-      "value": "none"
-    },
-    "fulfilment_type": {
-      "status": "found",
-      "evidence": "With our meal kit subscription service, you are always in control.",
-      "value": "subscription"
-    },
-    "max_fulfilment_days": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    },
-    "latest_service_date": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    },
-    "advance_payment": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    },
-    "refund_policy": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    },
-    "refund_window_days": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    },
-    "recurring_billing": {
-      "status": "found",
-      "evidence": "Offer only valid for new customers with qualifying auto-renewing subscription purchase.",
-      "value": true
-    },
-    "cancellation_terms_stated": {
-      "status": "found",
-      "evidence": "Pausing or canceling your meal delivery service should be done by 11:59 pm PST, five days before your next delivery schedule.",
-      "value": true
-    },
-    "business_identity_stated": {
-      "status": "not_stated",
-      "evidence": null,
-      "value": null
-    }
-  },
+  "extraction": null,
   "fulfilment_days": null,
   "as_of": "2026-12-01",
-  "format_errors": [],
-  "evidence_not_found": [],
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, evidence longer than 30 words",
+    "schema error: 1 problem(s): Value error, evidence longer than 30 words"
+  ],
+  "evidence_not_found": null,
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 8095,
-      "output_tokens": 366,
-      "called_at": "2026-12-01T07:53:19+00:00",
+      "input_tokens": 8035,
+      "output_tokens": 455,
+      "called_at": "2026-12-01T08:07:41+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 8066,
+      "output_tokens": 440,
+      "called_at": "2026-12-01T08:07:45+00:00",
       "cached": false
     }
   ],
