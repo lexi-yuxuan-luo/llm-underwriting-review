@@ -38,7 +38,9 @@ MIN_CHARS = 500          # less text than this counts as a failed fetch
 DELAY_SECONDS = 3
 
 
-def page_text(html: str) -> str:
+def page_text(html: bytes) -> str:
+    # Pass raw bytes so BeautifulSoup reads the charset from the page itself;
+    # guessing it from HTTP headers garbled characters such as dashes.
     soup = BeautifulSoup(html, "html.parser")
     for tag in soup(["script", "style", "noscript", "svg", "iframe"]):
         tag.decompose()
@@ -46,7 +48,7 @@ def page_text(html: str) -> str:
     return "\n".join(line for line in lines if line)[:MAX_CHARS_PER_PAGE]
 
 
-def candidate_links(html: str, base_url: str) -> list[str]:
+def candidate_links(html: bytes, base_url: str) -> list[str]:
     soup = BeautifulSoup(html, "html.parser")
     host = urlparse(base_url).netloc
     found = []
@@ -79,8 +81,8 @@ def fetch_site(site_id: str, url: str) -> dict:
     if home.status_code != 200:
         return {"status": f"http_{home.status_code}", "pages": 0, "chars": 0}
 
-    parts = [f"=== PAGE: {url} ===\n{page_text(home.text)}"]
-    for link in candidate_links(home.text, url):
+    parts = [f"=== PAGE: {url} ===\n{page_text(home.content)}"]
+    for link in candidate_links(home.content, url):
         if not allowed(link):
             continue
         time.sleep(DELAY_SECONDS)
@@ -89,7 +91,7 @@ def fetch_site(site_id: str, url: str) -> dict:
         except requests.RequestException:
             continue
         if r.status_code == 200 and "html" in r.headers.get("content-type", ""):
-            parts.append(f"=== PAGE: {link} ===\n{page_text(r.text)}")
+            parts.append(f"=== PAGE: {link} ===\n{page_text(r.content)}")
 
     text = "\n\n".join(parts)
     out = config.RAW_SITES_DIR / f"{site_id}.txt"
