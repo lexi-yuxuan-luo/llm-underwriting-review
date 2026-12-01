@@ -20,6 +20,11 @@
       "evidence": null,
       "value": null
     },
+    "latest_service_date": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
     "advance_payment": {
       "status": "not_stated",
       "evidence": null,
@@ -51,6 +56,8 @@
       "value": true
     }
   },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
   "format_errors": [],
   "evidence_not_found": [
     "restricted_category"
@@ -58,9 +65,9 @@
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7822,
-      "output_tokens": 333,
-      "called_at": "2026-12-01T07:48:57+00:00",
+      "input_tokens": 7960,
+      "output_tokens": 356,
+      "called_at": "2026-12-01T07:53:21+00:00",
       "cached": false
     }
   ],

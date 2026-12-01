@@ -2,8 +2,8 @@
   "extraction": {
     "site_category": {
       "status": "found",
-      "evidence": "Fresh, portioned ingredients and step-by-step recipes are delivered right to your door in a convenient meal box.",
-      "value": "food_delivery"
+      "evidence": "Enjoy delicious, home-cooked meals without sacrificing quality, variety, or your health goals.",
+      "value": "subscription"
     },
     "restricted_category": {
       "status": "found",
@@ -16,6 +16,11 @@
       "value": "subscription"
     },
     "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
       "status": "not_stated",
       "evidence": null,
       "value": null
@@ -51,23 +56,16 @@
       "value": null
     }
   },
-  "format_errors": [
-    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
-  ],
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
+  "format_errors": [],
   "evidence_not_found": [],
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7957,
-      "output_tokens": 348,
-      "called_at": "2026-12-01T07:48:52+00:00",
-      "cached": false
-    },
-    {
-      "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7996,
-      "output_tokens": 349,
-      "called_at": "2026-12-01T07:48:55+00:00",
+      "input_tokens": 8095,
+      "output_tokens": 366,
+      "called_at": "2026-12-01T07:53:19+00:00",
       "cached": false
     }
   ],

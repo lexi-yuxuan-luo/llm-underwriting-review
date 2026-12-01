@@ -12,10 +12,15 @@
     },
     "fulfilment_type": {
       "status": "found",
-      "evidence": "Spend more to earn free shipping!",
+      "evidence": "Shipping $5.00 Subtotal",
       "value": "physical_shipping"
     },
     "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
       "status": "not_stated",
       "evidence": null,
       "value": null
@@ -51,14 +56,16 @@
       "value": true
     }
   },
+  "fulfilment_days": null,
+  "as_of": "2026-12-01",
   "format_errors": [],
   "evidence_not_found": [],
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7015,
-      "output_tokens": 341,
-      "called_at": "2026-12-01T07:48:41+00:00",
+      "input_tokens": 7139,
+      "output_tokens": 363,
+      "called_at": "2026-12-01T07:53:10+00:00",
       "cached": false
     }
   ],

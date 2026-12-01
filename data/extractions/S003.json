@@ -16,9 +16,14 @@
       "value": "service_future_date"
     },
     "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "latest_service_date": {
       "status": "found",
       "evidence": "APR 9-11 & 16-18, 2027",
-      "value": 494
+      "value": "2027-04-18"
     },
     "advance_payment": {
       "status": "found",
@@ -27,7 +32,7 @@
     },
     "refund_policy": {
       "status": "found",
-      "evidence": "All sales are final âno refunds, cancellations or exchanges (unless the festival is postponed or canceled).",
+      "evidence": "All sales are final —no refunds, cancellations or exchanges (unless the festival is postponed or canceled).",
       "value": "no_refunds"
     },
     "refund_window_days": {
@@ -51,23 +56,16 @@
       "value": true
     }
   },
-  "format_errors": [
-    "schema error: 1 problem(s): Value error, evidence longer than 30 words"
-  ],
+  "fulfilment_days": 138,
+  "as_of": "2026-12-01",
+  "format_errors": [],
   "evidence_not_found": [],
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 7888,
-      "output_tokens": 409,
-      "called_at": "2026-12-01T07:48:44+00:00",
-      "cached": false
-    },
-    {
-      "model_reported": "deepseek-v4.1-flash-1017",
       "input_tokens": 7919,
-      "output_tokens": 399,
-      "called_at": "2026-12-01T07:48:47+00:00",
+      "output_tokens": 423,
+      "called_at": "2026-12-01T07:53:12+00:00",
       "cached": false
     }
   ],

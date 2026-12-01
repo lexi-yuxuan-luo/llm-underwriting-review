@@ -2,23 +2,28 @@
   "extraction": {
     "site_category": {
       "status": "found",
-      "evidence": "Real and remarkable small group trips worldwide",
+      "evidence": "Best Small Group Tours & Adventure Travel | Intrepid Travel US",
       "value": "travel"
     },
     "restricted_category": {
       "status": "found",
-      "evidence": "Best Small Group Tours & Adventure Travel | Intrepid Travel US",
+      "evidence": "Real and remarkable small group trips worldwide",
       "value": "none"
     },
     "fulfilment_type": {
       "status": "found",
-      "evidence": "Lowest price 22 Jul 2028",
+      "evidence": "Lowest price 09 Jun 2027",
       "value": "service_future_date"
     },
     "max_fulfilment_days": {
       "status": "not_stated",
       "evidence": null,
       "value": null
+    },
+    "latest_service_date": {
+      "status": "found",
+      "evidence": "Wild Canada & Alaska: Vancouver to Anchorage 16 days SSVA From USD $5,540 Lowest price 22 Jul 2028",
+      "value": "2028-07-22"
     },
     "advance_payment": {
       "status": "found",
@@ -51,14 +56,16 @@
       "value": null
     }
   },
+  "fulfilment_days": 599,
+  "as_of": "2026-12-01",
   "format_errors": [],
   "evidence_not_found": [],
   "calls": [
     {
       "model_reported": "deepseek-v4.1-flash-1017",
-      "input_tokens": 9863,
-      "output_tokens": 305,
-      "called_at": "2026-12-01T07:48:50+00:00",
+      "input_tokens": 10001,
+      "output_tokens": 360,
+      "called_at": "2026-12-01T07:53:15+00:00",
       "cached": false
     }
   ],
