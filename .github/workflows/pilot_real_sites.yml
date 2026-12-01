@@ -1,4 +1,4 @@
-name: Real sites - fetch and extract
+name: Real sites - fetch, extract and pre-label
 
 # Started by hand from the Actions tab.
 on:
@@ -22,10 +22,14 @@ jobs:
         env:
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
         run: python src/extract.py
+      - name: Pre-label with a second model (for human review)
+        env:
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+        run: python src/prelabel.py
       - name: Save fetch log, extractions and LLM cache
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/fetch_log.csv data/extractions data/llm_cache || true
+          git add data/fetch_log.csv data/extractions data/prelabels data/llm_cache || true
           git diff --cached --quiet || (git commit -m "Real sites: fetch log and extractions" && git push)

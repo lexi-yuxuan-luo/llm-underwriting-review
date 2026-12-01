@@ -5,9 +5,9 @@ Output: data/raw_sites/<site_id>.txt   plain text of up to 5 pages (NOT committe
         data/fetch_log.csv             one row per site: status, pages, characters (committed)
 
 How it works:
-- Fetch the homepage, then follow up to 4 links on the same site whose link
-  text or address mentions shipping, delivery, returns, refunds, terms, FAQ
-  or about. These are the pages where the facts we need usually live.
+- Fetch the homepage, then follow up to 4 links on the same site, one per
+  topic in priority order: shipping, returns/refunds, terms, FAQ, cancellation,
+  about. These are the pages where the facts we need usually live.
 - Respect robots.txt and wait between requests.
 - Sites that render their content with JavaScript return little text to a
   plain HTTP request. They are logged as failures, not fixed by hand, so the
@@ -30,8 +30,6 @@ import config  # noqa: E402
 
 USER_AGENT = ("Mozilla/5.0 (compatible; llm-underwriting-review/0.1; "
               "research project; +https://github.com/lexi-yuxuan-luo)")
-KEYWORDS = ("shipping", "delivery", "dispatch", "return", "refund", "terms",
-            "conditions", "faq", "help", "about", "cancel", "booking")
 MAX_EXTRA_PAGES = 4
 MAX_CHARS_PER_PAGE = 8_000
 MIN_CHARS = 500          # less text than this counts as a failed fetch
@@ -48,16 +46,28 @@ def page_text(html: bytes) -> str:
     return "\n".join(line for line in lines if line)[:MAX_CHARS_PER_PAGE]
 
 
+# Link topics in priority order: one page per topic, most useful topics first.
+TOPICS = (("shipping", "delivery", "dispatch"), ("return", "refund"),
+          ("terms", "conditions"), ("faq", "help"), ("cancel", "booking"), ("about",))
+
+
 def candidate_links(html: bytes, base_url: str) -> list[str]:
     soup = BeautifulSoup(html, "html.parser")
     host = urlparse(base_url).netloc
-    found = []
+    links = []
     for a in soup.find_all("a", href=True):
         url = urljoin(base_url, a["href"]).split("#")[0]
-        label = (a.get_text(" ", strip=True) + " " + url).lower()
-        if urlparse(url).netloc == host and any(k in label for k in KEYWORDS) and url not in found:
-            found.append(url)
-    return found[:MAX_EXTRA_PAGES]
+        if urlparse(url).netloc == host and url.rstrip("/") != base_url.rstrip("/"):
+            links.append((url, (a.get_text(" ", strip=True) + " " + url).lower()))
+    chosen = []
+    for words in TOPICS:
+        for url, label in links:
+            if url not in chosen and any(w in label for w in words):
+                chosen.append(url)
+                break
+        if len(chosen) == MAX_EXTRA_PAGES:
+            break
+    return chosen
 
 
 def fetch_site(site_id: str, url: str) -> dict:
@@ -73,15 +83,21 @@ def fetch_site(site_id: str, url: str) -> dict:
         return robots is None or robots.can_fetch(USER_AGENT, u)
 
     if not allowed(url):
-        return {"status": "blocked_by_robots", "pages": 0, "chars": 0}
+        return {"status": "blocked_by_robots", "pages": 0, "chars": 0, "page_urls": ""}
     try:
         home = session.get(url, timeout=20)
     except requests.RequestException as e:
-        return {"status": f"error:{type(e).__name__}", "pages": 0, "chars": 0}
+        return {"status": f"error:{type(e).__name__}", "pages": 0, "chars": 0, "page_urls": ""}
     if home.status_code != 200:
-        return {"status": f"http_{home.status_code}", "pages": 0, "chars": 0}
+        return {"status": f"http_{home.status_code}", "pages": 0, "chars": 0, "page_urls": ""}
 
-    parts = [f"=== PAGE: {url} ===\n{page_text(home.content)}"]
+    def add(u, content):
+        t = page_text(content)
+        parts.append(f"=== PAGE: {u} ===\n{t}")
+        pages.append(u + (" [truncated]" if len(t) >= MAX_CHARS_PER_PAGE else ""))
+
+    parts, pages = [], []
+    add(url, home.content)
     for link in candidate_links(home.content, url):
         if not allowed(link):
             continue
@@ -91,14 +107,14 @@ def fetch_site(site_id: str, url: str) -> dict:
         except requests.RequestException:
             continue
         if r.status_code == 200 and "html" in r.headers.get("content-type", ""):
-            parts.append(f"=== PAGE: {link} ===\n{page_text(r.content)}")
+            add(link, r.content)
 
     text = "\n\n".join(parts)
     out = config.RAW_SITES_DIR / f"{site_id}.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding="utf-8")
     status = "ok" if len(text) >= MIN_CHARS else "too_little_text"
-    return {"status": status, "pages": len(parts), "chars": len(text)}
+    return {"status": status, "pages": len(parts), "chars": len(text), "page_urls": " | ".join(pages)}
 
 
 def main():
@@ -108,7 +124,8 @@ def main():
     for s in sites:
         result = fetch_site(s["site_id"], s["url"])
         print(f"{s['site_id']}: {result}")
-        rows.append({"site_id": s["site_id"], "fetched_on": date.today().isoformat(), **result})
+        rows.append({"site_id": s["site_id"], "category_guess": s.get("category_guess", ""),
+                     "fetched_on": date.today().isoformat(), **result})
         time.sleep(DELAY_SECONDS)
     with open(config.FETCH_LOG, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=rows[0].keys())

@@ -29,13 +29,13 @@ from src.schema import failed_evidence_fields, fulfilment_days, parse_extraction
 PROMPT_FILE = config.ROOT / "prompts" / "extract.md"
 
 
-def extract(site_text: str, as_of: date) -> dict:
+def extract(site_text: str, as_of: date, model: str = config.EXTRACT_MODEL) -> dict:
     system = PROMPT_FILE.read_text(encoding="utf-8")
     user = f"Website text:\n\n{site_text}"
     calls, errors = [], []
 
     for attempt in (1, 2):
-        r = call_llm(config.EXTRACT_MODEL, system, user, json_output=True, thinking=False)
+        r = call_llm(model, system, user, json_output=True, thinking=False)
         calls.append({k: r[k] for k in ("model_reported", "input_tokens",
                                         "output_tokens", "called_at", "cached")})
         ex, err = parse_extraction(r["text"] or "")
@@ -57,24 +57,29 @@ def extract(site_text: str, as_of: date) -> dict:
     }
 
 
-def main():
-    """Extract every real site that was fetched successfully."""
+def main(model: str = config.EXTRACT_MODEL, out_dir: Path = config.EXTRACTIONS_DIR):
+    """Run one model over every real site that was fetched successfully."""
     with open(config.FETCH_LOG, newline="", encoding="utf-8") as f:
         log = list(csv.DictReader(f))
-    config.EXTRACTIONS_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(parents=True, exist_ok=True)
     for row in log:
         if row["status"] != "ok":
             print(f"{row['site_id']}: skipped ({row['status']})")
             continue
         text = (config.RAW_SITES_DIR / f"{row['site_id']}.txt").read_text(encoding="utf-8")
         as_of = date.fromisoformat(row["fetched_on"]) if row.get("fetched_on") else date.today()
-        result = extract(text, as_of)
+        try:
+            result = extract(text, as_of, model)
+        except Exception as e:  # one failed site must not stop the batch
+            print(f"{row['site_id']}: CALL FAILED ({type(e).__name__}: {e})")
+            continue
         result["site_id"] = row["site_id"]
-        out = config.EXTRACTIONS_DIR / f"{row['site_id']}.json"
+        out = out_dir / f"{row['site_id']}.json"
         out.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
         ok = "ok" if result["extraction"] else "FORMAT FAILED"
-        print(f"{row['site_id']}: {ok}; days {result['fulfilment_days']}; evidence not found: {result['evidence_not_found']}; "
-              f"tokens {sum(c['input_tokens'] for c in result['calls'])} in / "
+        print(f"{row['site_id']}: {ok}; days {result['fulfilment_days']}; evidence not found: "
+              f"{result['evidence_not_found']}; tokens "
+              f"{sum(c['input_tokens'] for c in result['calls'])} in / "
               f"{sum(c['output_tokens'] for c in result['calls'])} out")
 
 

@@ -28,6 +28,7 @@ SITES_FILE = ROOT / "sites.csv"                   # site list (repo is private w
 RAW_SITES_DIR = ROOT / "data" / "raw_sites"       # raw page text: never committed (.gitignore)
 FETCH_LOG = ROOT / "data" / "fetch_log.csv"
 EXTRACTIONS_DIR = ROOT / "data" / "extractions"
+PRELABELS_DIR = ROOT / "data" / "prelabels"
 
 # --- Project 1 (merchant-risk-reserve-engine), used from step 4 onwards ---
 PROJECT1_DIR = ROOT.parent / "merchant-risk-reserve-engine"
