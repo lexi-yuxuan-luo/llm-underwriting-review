@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# Raw text of real websites is never committed (copyright and site terms).
+data/raw_sites/
