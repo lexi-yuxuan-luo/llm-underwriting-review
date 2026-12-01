@@ -1,0 +1,17 @@
+{
+  "request": {
+    "model": "qwen3.7-max",
+    "system": "You extract facts from merchant websites. Reply with one JSON object only.",
+    "user": "Website text: \"Pre-orders ship 6-8 weeks after the campaign closes. Refunds as store credit only.\" Return JSON with keys \"max_fulfilment_days\" (integer, your best single number) and \"evidence\" (the exact sentence you used).",
+    "json_output": true,
+    "thinking": false,
+    "temperature": 0.0
+  },
+  "response": {
+    "text": "{\"max_fulfilment_days\": 56, \"evidence\": \"Pre-orders ship 6-8 weeks after the campaign closes.\"}",
+    "model_reported": "qwen3.7-max",
+    "input_tokens": 89,
+    "output_tokens": 31,
+    "called_at": "2026-12-01T07:43:24+00:00"
+  }
+}
