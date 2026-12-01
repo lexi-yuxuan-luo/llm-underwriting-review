@@ -1,48 +1,48 @@
-site_id,url,category_guess,why_chosen
-S001,https://frame.work/,electronics,laptops sold in pre-order batches
-S002,https://www.allbirds.com/,retail_physical,large brand; documented shipping and returns
-S003,https://www.coachella.com/,events_ticketing,festival passes sold months ahead; no refunds
-S004,https://www.intrepidtravel.com/,travel,tours booked up to two years ahead with deposits
-S005,https://www.hellofresh.com/,subscription,meal-kit subscription
-S006,https://www.headspace.com/,subscription,app subscription with trial
-S007,https://www.patagonia.com/,retail_physical,large brand
-S008,https://bombas.com/,retail_physical,large brand
-S009,https://www.notaryceramics.com/,retail_physical,small shop; no refunds or exchanges
-S010,https://emilydemolly.com/,retail_physical,small shop; all sales final
-S011,https://jemmasiles.com/,retail_physical,small artist shop; store credit only
-S012,https://summersolacetallow.com/,retail_physical,small shop; final sale with fee
-S013,https://sundae.school/,retail_physical,small brand; store credit for pre-orders
-S014,https://nyahallo.com/,retail_physical,small brand; pre-order model
-S015,https://shop.tortoisegeneralstore.com/,retail_physical,small shop; store credit returns
-S016,https://teenage.engineering/,electronics,electronics; pre-orders
-S017,https://shop.pimoroni.com/,electronics,small electronics shop; pre-order FAQ
-S018,https://www.keychron.com/,electronics,keyboards
-S019,https://us.nothing.tech/,electronics,phones and audio
-S020,https://www.ifixit.com/,electronics,repair parts and tools
-S021,https://www.humblebundle.com/,digital_goods,game bundles
-S022,https://www.gog.com/,digital_goods,game downloads
-S023,https://affinity.serif.com/,digital_goods,software licences
-S024,https://creativemarket.com/,digital_goods,fonts and templates
-S025,https://www.myfonts.com/,digital_goods,font licences
-S026,https://www.dollarshaveclub.com/,subscription,razor subscription
-S027,https://www.masterclass.com/,subscription,annual membership
-S028,https://drinkag1.com/,subscription,supplement subscription (restricted category)
-S029,https://ritual.com/,subscription,vitamin subscription (restricted category)
-S030,https://www.blueapron.com/,subscription,meal kits
-S031,https://www.gadventures.com/,travel,tours booked ahead
-S032,https://www.contiki.com/,travel,tours for young travellers
-S033,https://www.responsibletravel.com/,travel,holiday marketplace
-S034,https://www.wildfrontierstravel.com/,travel,small tour operator
-S035,https://www.glastonburyfestivals.co.uk/,events_ticketing,festival
-S036,https://websummit.com/,events_ticketing,conference tickets
-S037,https://www.sxsw.com/,events_ticketing,festival and conference badges
-S038,https://www.edfringe.com/,events_ticketing,arts festival tickets
-S039,https://www.sweetgreen.com/,food_delivery,prepared food ordering
-S040,https://leon.co/,food_delivery,prepared food ordering (UK)
-S041,https://www.pret.co.uk/,food_delivery,prepared food (UK)
-S042,https://www.dominos.co.uk/,food_delivery,pizza delivery (UK)
-S043,https://www.honestburgers.co.uk/,food_delivery,restaurant delivery (UK)
-S044,https://www.cbdistillery.com/,retail_physical,CBD products (restricted category)
-S045,https://www.charlottesweb.com/,retail_physical,CBD products (restricted category)
-S046,https://angeltype.com/,retail_physical,small shop; pre-orders
-S047,https://lights.com/,retail_physical,lighting; pre-orders charged in full
+site_id,url,category_guess,why_chosen,batch,group
+S001,https://frame.work/,electronics,laptops sold in pre-order batches,,
+S002,https://www.allbirds.com/,retail_physical,large brand; documented shipping and returns,mvp,review
+S003,https://www.coachella.com/,events_ticketing,festival passes sold months ahead; no refunds,mvp,review
+S004,https://www.intrepidtravel.com/,travel,tours booked up to two years ahead with deposits,mvp,review
+S005,https://www.hellofresh.com/,subscription,meal-kit subscription,mvp,review
+S006,https://www.headspace.com/,subscription,app subscription with trial,mvp,review
+S007,https://www.patagonia.com/,retail_physical,large brand,,
+S008,https://bombas.com/,retail_physical,large brand,,
+S009,https://www.notaryceramics.com/,retail_physical,small shop; no refunds or exchanges,mvp,review
+S010,https://emilydemolly.com/,retail_physical,small shop; all sales final,mvp,blind
+S011,https://jemmasiles.com/,retail_physical,small artist shop; store credit only,mvp,review
+S012,https://summersolacetallow.com/,retail_physical,small shop; final sale with fee,,
+S013,https://sundae.school/,retail_physical,small brand; store credit for pre-orders,mvp,blind
+S014,https://nyahallo.com/,retail_physical,small brand; pre-order model,,
+S015,https://shop.tortoisegeneralstore.com/,retail_physical,small shop; store credit returns,,
+S016,https://teenage.engineering/,electronics,electronics; pre-orders,mvp,review
+S017,https://shop.pimoroni.com/,electronics,small electronics shop; pre-order FAQ,mvp,review
+S018,https://www.keychron.com/,electronics,keyboards,mvp,review
+S019,https://us.nothing.tech/,electronics,phones and audio,mvp,review
+S020,https://www.ifixit.com/,electronics,repair parts and tools,mvp,review
+S021,https://www.humblebundle.com/,digital_goods,game bundles,mvp,review
+S022,https://www.gog.com/,digital_goods,game downloads,,
+S023,https://affinity.serif.com/,digital_goods,software licences,,
+S024,https://creativemarket.com/,digital_goods,fonts and templates,,
+S025,https://www.myfonts.com/,digital_goods,font licences,,
+S026,https://www.dollarshaveclub.com/,subscription,razor subscription,mvp,review
+S027,https://www.masterclass.com/,subscription,annual membership,,
+S028,https://drinkag1.com/,subscription,supplement subscription (restricted category),,
+S029,https://ritual.com/,subscription,vitamin subscription (restricted category),mvp,review
+S030,https://www.blueapron.com/,subscription,meal kits,,
+S031,https://www.gadventures.com/,travel,tours booked ahead,mvp,review
+S032,https://www.contiki.com/,travel,tours for young travellers,mvp,review
+S033,https://www.responsibletravel.com/,travel,holiday marketplace,mvp,review
+S034,https://www.wildfrontierstravel.com/,travel,small tour operator,mvp,blind
+S035,https://www.glastonburyfestivals.co.uk/,events_ticketing,festival,,
+S036,https://websummit.com/,events_ticketing,conference tickets,,
+S037,https://www.sxsw.com/,events_ticketing,festival and conference badges,mvp,review
+S038,https://www.edfringe.com/,events_ticketing,arts festival tickets,mvp,blind
+S039,https://www.sweetgreen.com/,food_delivery,prepared food ordering,mvp,review
+S040,https://leon.co/,food_delivery,prepared food ordering (UK),mvp,blind
+S041,https://www.pret.co.uk/,food_delivery,prepared food (UK),mvp,blind
+S042,https://www.dominos.co.uk/,food_delivery,pizza delivery (UK),,
+S043,https://www.honestburgers.co.uk/,food_delivery,restaurant delivery (UK),mvp,blind
+S044,https://www.cbdistillery.com/,retail_physical,CBD products (restricted category),mvp,blind
+S045,https://www.charlottesweb.com/,retail_physical,CBD products (restricted category),mvp,blind
+S046,https://angeltype.com/,retail_physical,small shop; pre-orders,,
+S047,https://lights.com/,retail_physical,lighting; pre-orders charged in full,mvp,blind
