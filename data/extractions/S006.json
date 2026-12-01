@@ -1,0 +1,68 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "50% off your first year, then your subscription automatically renews at full price.",
+      "value": "subscription"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Through evidence-based meditation and mindfulness tools, sleep resources, mental health coaching, and more, Headspace helps you create life-changing habits",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Yes, your annual or monthly subscription will auto-renew.",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Unless canceled, monthly subscriptions automatically renew each month and annual subscriptions automatically renew each year on the day you subscribed.",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Your subscription can be canceled at any time.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026 Headspace Inc.",
+      "value": true
+    }
+  },
+  "format_errors": [],
+  "evidence_not_found": [
+    "restricted_category"
+  ],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7822,
+      "output_tokens": 333,
+      "called_at": "2026-12-01T07:48:57+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S006"
+}

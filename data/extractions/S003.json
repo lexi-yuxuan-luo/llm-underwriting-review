@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "A festival pass is a single wristband that is worn all three days.",
+      "value": "events_ticketing"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "A festival pass is a single wristband that is worn all three days.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "APR 9-11 & 16-18, 2027",
+      "value": "service_future_date"
+    },
+    "max_fulfilment_days": {
+      "status": "found",
+      "evidence": "APR 9-11 & 16-18, 2027",
+      "value": 494
+    },
+    "advance_payment": {
+      "status": "found",
+      "evidence": "$49 down at checkout, then divide the remaining balance over equal payments through January 2027.",
+      "value": true
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "All sales are final âno refunds, cancellations or exchanges (unless the festival is postponed or canceled).",
+      "value": "no_refunds"
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "$49 down at checkout, then divide the remaining balance over equal payments through January 2027.",
+      "value": false
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "If payment is not received by the 10th day after the initial charge is due, your order may be canceled at any time",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "© 2026 Goldenvoice",
+      "value": true
+    }
+  },
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, evidence longer than 30 words"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7888,
+      "output_tokens": 409,
+      "called_at": "2026-12-01T07:48:44+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7919,
+      "output_tokens": 399,
+      "called_at": "2026-12-01T07:48:47+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S003"
+}

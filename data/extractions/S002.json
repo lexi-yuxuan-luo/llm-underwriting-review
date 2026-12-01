@@ -1,0 +1,66 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Allbirds: Comfortable, Sustainable Shoes & Apparel",
+      "value": "retail_physical"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "Lightweight, bouncy, and wildly comfortable, Allbirds shoes make any outing feel effortless.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "Spend more to earn free shipping!",
+      "value": "physical_shipping"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "found",
+      "evidence": "Refunds will only be applied to the original form of payment.",
+      "value": "full_refund"
+    },
+    "refund_window_days": {
+      "status": "found",
+      "evidence": "Our standard return policy is 15 days.",
+      "value": 15
+    },
+    "recurring_billing": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "cancellation_terms_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "business_identity_stated": {
+      "status": "found",
+      "evidence": "AB Dnam, LLC, a Florida limited liability company with its principal place of business at 8484 Wilshire Blvd., Beverly Hills, CA 90211.",
+      "value": true
+    }
+  },
+  "format_errors": [],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7015,
+      "output_tokens": 341,
+      "called_at": "2026-12-01T07:48:41+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S002"
+}

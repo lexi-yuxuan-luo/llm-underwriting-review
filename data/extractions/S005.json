@@ -1,0 +1,75 @@
+{
+  "extraction": {
+    "site_category": {
+      "status": "found",
+      "evidence": "Fresh, portioned ingredients and step-by-step recipes are delivered right to your door in a convenient meal box.",
+      "value": "food_delivery"
+    },
+    "restricted_category": {
+      "status": "found",
+      "evidence": "From quick-prep meal kits to ready-made meals, HelloFresh gives you more time, less stress, and better eating—night after night.",
+      "value": "none"
+    },
+    "fulfilment_type": {
+      "status": "found",
+      "evidence": "With our meal kit subscription service, you are always in control.",
+      "value": "subscription"
+    },
+    "max_fulfilment_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "advance_payment": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_policy": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "refund_window_days": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    },
+    "recurring_billing": {
+      "status": "found",
+      "evidence": "Offer only valid for new customers with qualifying auto-renewing subscription purchase.",
+      "value": true
+    },
+    "cancellation_terms_stated": {
+      "status": "found",
+      "evidence": "Pausing or canceling your meal delivery service should be done by 11:59 pm PST, five days before your next delivery schedule.",
+      "value": true
+    },
+    "business_identity_stated": {
+      "status": "not_stated",
+      "evidence": null,
+      "value": null
+    }
+  },
+  "format_errors": [
+    "schema error: 1 problem(s): Value error, status 'not_stated' must have value and evidence set to null"
+  ],
+  "evidence_not_found": [],
+  "calls": [
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7957,
+      "output_tokens": 348,
+      "called_at": "2026-12-01T07:48:52+00:00",
+      "cached": false
+    },
+    {
+      "model_reported": "deepseek-v4.1-flash-1017",
+      "input_tokens": 7996,
+      "output_tokens": 349,
+      "called_at": "2026-12-01T07:48:55+00:00",
+      "cached": false
+    }
+  ],
+  "site_id": "S005"
+}
