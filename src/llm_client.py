@@ -87,7 +87,11 @@ def call_llm(model: str, system: str, user: str,
         "output_tokens": resp.usage.completion_tokens,
         "called_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
+    # The user message can contain the raw text of a real website, which must not
+    # be published, so the cache keeps only its fingerprint and length.
+    stored_request = {**request, "user": {
+        "sha256": hashlib.sha256(user.encode("utf-8")).hexdigest(), "chars": len(user)}}
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps({"request": request, "response": response},
+    path.write_text(json.dumps({"request": stored_request, "response": response},
                                ensure_ascii=False, indent=2), encoding="utf-8")
     return {**response, "cached": False}
